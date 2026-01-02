@@ -1,0 +1,246 @@
+ :root{
+      --bg:#0f1222;
+      --card:rgba(255, 255, 255, 0.05);
+      --accent:#20d49b;
+      --text:#ffffff;
+      --muted:#a5accf;
+      --border:rgba(255,255,255,.08);
+    }
+
+.subsecCiber{
+    text-align: center;
+    margin-top: 10%;
+}
+
+.subsecCiber h1{
+    color: aliceblue;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.sec1Ciber{
+    display: flex;
+    gap: 20px;
+}
+
+.contCiber{
+    text-align: center;
+}
+
+.contCiber img{
+    width: 25%;
+}
+
+.contCiber h2{
+    font-size: 37px;
+    margin-bottom: 10px;
+}
+
+.contCiber p{
+    font-size: 25px;
+    color: aliceblue;
+}
+
+.procesos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.proceso {
+    padding: 25px 15px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* Ícono */
+.proceso .icono img {
+    width: 100%;
+}
+
+/* Título */
+.proceso h3 {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Panel azul (invisible al inicio) */
+.hover-panel {
+    opacity: 0;
+    transform: scale(0.9);
+    pointer-events: none;
+    transition: all 0.35s ease;
+    position: absolute;
+    inset: 0;
+    background: #0D1F26;
+    color: #fff;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.hover-panel h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.hover-panel p {
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 15px;
+}
+
+.comp2{
+  margin-top: 10%;
+}
+.slider {
+  width: 350px;
+  height: 100px;
+  position: relative;
+  overflow: hidden;
+}
+.slide {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  animation: slideshow 60s linear infinite;
+}
+.slide img {
+  height: 90px;
+  padding: 0 30px 0 30px;
+}
+
+@keyframes slideshow {
+  0%{ 
+    transform: translatex(0);
+  }
+  100%{
+    transform: translatex(-500%);
+  }
+}
+
+.slider::before, .slider::after {
+  height: 100px;
+  width: 200px;
+  position: absolute;
+  content: "";
+  z-index: 2;
+}
+.slider::before {
+  left: 0;
+  top: 0;
+}
+.slider::after {
+  right:0;
+  top:0;
+  transform: rotateZ(180deg);
+}
+.container{
+      max-width:1200px;
+      margin:auto;
+      padding:2rem 1.5rem 4rem;
+      display:grid;
+      gap:2rem;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:2rem;
+      display:grid;
+      gap:1rem;
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .card:hover{
+      transform:translateY(-4px);
+      box-shadow:0 20px 40px rgba(0,0,0,.35);
+    }
+    .number{
+      color:var(--accent);
+      font-weight:700;
+      font-size:1.1rem;
+      letter-spacing:.05em;
+    }
+    .card h3{
+      margin:0;
+      text-align: left;
+    }
+    .card p{
+      color:var(--muted);
+      line-height:1.6;
+      font-size:.95rem;
+    }
+    .card ul{
+      margin:0;
+      padding-left:1.2rem;
+      color:var(--muted);
+      font-size:.95rem;
+      line-height:1.6;
+    }
+/* Tablets */
+@media (min-width: 600px) {
+    .procesos {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .proceso {
+        flex: 1;
+        border-bottom: none;
+    }
+
+    .proceso:last-child {
+        border-right: none;
+    }
+
+  /* 🔵 EFECTO EXPANSIÓN + PANEL AZUL */
+    .proceso:hover {
+        flex: 5;               /* ← EXPANSIÓN lateral */
+        transform: scale(1.05);  /* ← EXPANSIÓN general */
+    }
+
+    .proceso:hover .hover-panel {
+        opacity: 1;
+        transform: scale(1);
+        pointer-events: auto;
+    }
+
+    .slider {
+        width: 700px;
+        height: 100px;
+        position: relative;
+        overflow: hidden;
+    }
+    @keyframes slideshow {
+    0%{ 
+        transform: translatex(0);
+    }
+    100%{
+        transform: translatex(-190%);
+    }
+    }
+
+     .container{grid-template-columns:repeat(2,1fr)}
+}
+
+
+/* Laptops and Desktop */
+@media (min-width: 1024px) {
+    .proceso .icono img {
+        width:100%;
+    }
+    .slider {
+        width: 1000px; 
+        height: 100px;
+        position: relative;
+        overflow: hidden;
+    }
+    .container{grid-template-columns:repeat(3,1fr)}
+}

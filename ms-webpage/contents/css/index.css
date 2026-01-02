@@ -1,0 +1,346 @@
+/*Tecnologias*/
+
+.comp2Index{
+  margin-top: 10%;
+}
+
+.numIndex {
+  min-width: 45px;
+  height: 45px;
+  background: #237ea6;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 100px;
+  margin-right: 2%;
+}
+
+.sliderIndex {
+  width: 350px;
+  height: 100px;
+  position: relative;
+  overflow: hidden;
+}
+.slideIndex {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  animation: slideshow 60s linear infinite;
+}
+.slideIndex img {
+  height: 90px;
+  padding: 0 30px 0 30px;
+}
+
+@keyframes slideshow {
+  0%{ 
+    transform: translatex(0);
+  }
+  100%{
+    transform: translatex(-500%);
+  }
+}
+
+.sliderIndex::before, .sliderIndex::after {
+  height: 100px;
+  width: 200px;
+  position: absolute;
+  content: "";
+  z-index: 2;
+}
+.sliderIndex::before {
+  left: 0;
+  top: 0;
+}
+.sliderIndex::after {
+  right:0;
+  top:0;
+  transform: rotateZ(180deg);
+}
+
+.cards-gridIndex {
+  display: grid;
+  gap: 20px;
+}
+
+/* Estilo de cada tarjeta */
+.cardIndex {
+  background: transparent;
+  border: 2px solid #237ea6;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardIndex:hover{
+    background-color: #237ea6;
+    transition-duration: 0.5s;
+}
+
+.cardIndex p {
+  line-height: 1.4;
+  max-width: 90%;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: aliceblue;
+}
+.comp3Index img{
+  margin: 2%;
+  width: 16%;
+}
+.clientesIndex img{
+  width: 100px;
+}
+
+.comp3Index{
+  margin-top: 10%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.comp8Index{
+  margin-top: 10%;
+}
+
+.servicesIndex {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.serviceIndex {
+  font-weight: 600;
+  font-size: 1.3rem;
+  position: relative;
+  padding-bottom: 0.5rem;
+  color: aliceblue;
+}
+
+.serviceIndex p{
+  font-size: 0.9rem;
+}
+
+.serviceIndex::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100px;
+  height: 4px;
+  border-radius: 10px;
+  background-color: #83a0b3;
+}
+
+.comp4Index{
+    margin-top: 10%;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.container1Index {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: 40px 0;
+}
+
+.container1Index .card1Index {
+	position: relative;
+	width: 300px;
+	height: 400px;
+	background: rgba(255, 255, 255, 0.05);
+	margin: 20px;
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+	border-radius: 15px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	backdrop-filter: blur(10px);
+}
+
+.container1Index .card1Index .content1Index {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	transition: 0.5s;
+}
+
+.container1Index .card1Index:hover .content1Index {
+	transform: translateY(-20px);
+}
+
+.container1Index .card1Index .content1Index .imgBxIndex {
+	position: relative;
+	width: 190px;
+	height: 160px;
+	overflow: hidden;
+}
+
+.container1Index .card1Index .content1Index .imgBxIndex img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.container1Index .card1Index .content1Index .contentBxIndex {
+  padding: 0 24px;  
+}
+
+.container1Index .card1Index .content1Index .contentBxIndex h3 {
+	color: #fff;
+	text-transform: uppercase;
+	font-weight: 900;
+	font-size: 28px;
+	text-align: center;
+	margin: 20px 0 10px;
+	line-height: 1.1em;
+}
+
+.container1Index .card1Index .content1Index .contentBxIndex span {
+    display: block;
+    color: #fff;
+	font-size: 12px;
+	font-weight: 300;
+    letter-spacing: 0.4px;
+	text-transform: initial;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.container1Index .card1Index .sciIndex {
+	position: absolute;
+	bottom: 40px;
+	display: flex;
+}
+
+.container1Index .card1Index .sciIndex li {
+	list-style: none;
+	margin: 0 6px;
+	transform: translateY(40px);
+	transition: 0.4s;
+	opacity: 0;
+}
+
+.container1Index .card1Index:hover .sciIndex li {
+	transform: translateY(0px);
+	opacity: 1;
+}
+
+.creditsIndex {
+    position: fixed;
+    color: white;
+    bottom: 32px;
+}
+
+.section1Index {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.services1Index {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+.service1Index {
+    text-align: left;
+    display: flex;
+}
+
+
+.service1Index img {
+    width: 50%;
+    margin-bottom: 15px;
+}
+
+
+.title1Index {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.linkVentajasIndex {
+  text-align: center;
+  margin: 5%;
+  padding: 10px;
+  border-radius: 25px;
+  background-color: #2b7baa;
+  width: 20%;
+}
+
+.linkVentajasIndex a{
+  font-weight: 700;
+  font-size: 20px;
+}
+
+@media (min-width: 768px) {
+    .sliderIndex {
+        width: 700px;
+        height: 100px;
+        position: relative;
+        overflow: hidden;
+    }
+    @keyframes slideshow {
+    0%{ 
+        transform: translatex(0);
+    }
+    100%{
+        transform: translatex(-190%);
+    }
+    }
+    .servicesIndex {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .cards-gridIndex {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .services1Index {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+}
+
+@media (min-width: 1000px) {
+    .sliderIndex {
+        width: 1000px; 
+        height: 100px;
+        position: relative;
+        overflow: hidden;
+    }
+
+   .servicesIndex {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

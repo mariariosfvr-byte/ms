@@ -1,0 +1,233 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-top: 10%;
+
+}
+.top-text{
+    color: #202D45;
+    font-size: 40px;
+}
+.top-img{
+    display: flex;
+    justify-content: end;
+}
+.top-img img{
+    width: 70%;
+}
+
+/*Contenido 3*/
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+  padding: 40px 20px;
+  width: 80%;
+  margin: auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  margin: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  margin-bottom: 50px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card .icon {
+  align-items: center;
+  justify-content: center;
+}
+
+.card .icon img {
+  width: 50%;
+  align-items: center;
+}
+
+.card img {
+    width: 50%;
+}
+
+.card p {
+  font-size: 20px;
+  color: #333;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+/*Contenido 3*/
+
+.container{
+    display: flex;
+    width: 400px;
+}
+
+.panel{
+    
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    flex: 0.5;
+
+
+    /*? final*/
+
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 10px;
+    /* //acelera al inico pero despues es lenta */
+    -webkit-transition: all 700ms ease-in;
+
+}
+.panel h3{
+    color: white;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+    font-size: 35px;
+    opacity: 0;
+}
+
+.panel.active {
+    flex: 5;
+
+}
+.panel.active h3{
+    opacity: 1;
+}
+
+/*Contenido 4*/
+
+.content4{
+    display: flex;
+    justify-content: space-between;
+    background-image: url(/img/pag-ilus2.png);
+    background-repeat: no-repeat;
+    background-size: 47%;
+    background-position: 100%;
+    
+}
+.sec1{
+    background-color: #202D45;
+    border-radius: 20px;
+    border-color: #202D45;
+    border: solid 10px #202D45;
+    color: #fff;
+}
+.sec1 h3{
+    font-size: 18px;
+}
+.sec1 p{
+    font-size: 13px;
+}
+
+/*Contenido 5*/
+
+.cont4{
+    display: flex;
+    background-image: url(/img/pag-ilus3.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: 0% 100%;
+}
+.ot{
+    width: 30%;
+}
+.cont4text{
+    width: 70%;
+    font-size: 15px;
+    color: #202D45;
+    padding-bottom: 10px;
+}
+
+@media (min-width: 768px){
+    .top{
+        flex-direction: row;
+        align-items: center;
+    }
+    .top-img img{
+        width: 90%;
+    }
+    .top-img{
+        display: flex;
+        position: unset;
+        margin: 0%;
+    }
+    .top-text{
+        font-size: 60px;
+    }
+    .container{
+        width: 768px;
+    }
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+     /*Contenido 3*/
+    .content4{
+        margin: 80px 80px;
+    }
+    .sec1{
+        width: 50%;
+        padding: 20px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .sec1 h3{
+        font-size: 35px;
+        margin: 0;
+        text-align: left;
+    }
+    .sec1 p{
+        font-size: 25px;
+    }
+    .sec2{
+        height: 500px;
+    }
+    .ot{
+        width: 50%;
+        height: 500px;
+    }
+    .cont4text{
+        align-items: center;
+        width: 50%;
+        font-size: 30px;
+        color: #202D45;
+    }
+}
+
+@media (min-width: 1024px) {
+    .top{
+        margin-top: 7%;
+    }
+    .top-text{
+        font-size: 90px;
+        width: 40%;
+    }
+    .container{
+        width: 1024px;
+    }
+    .cards-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+      
+}

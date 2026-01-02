@@ -1,0 +1,14 @@
+name: 'Tema Hela'
+type: theme
+description: 'Tema personalizado para Hela'
+core_version_requirement: ^11
+package: Custom
+libraries:
+  - hela_theme/global-styling
+  - hela_theme/global-scripts
+  - hela_theme/libs
+base theme: stable9
+regions:
+  header: 'Header'
+  content: 'Content'
+  footer: 'Footer'

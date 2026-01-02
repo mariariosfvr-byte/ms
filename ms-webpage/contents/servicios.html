@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/banner.css">
+    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="img/white-logo@72x.png" alt=""></div>
+        <div class="hamburger" id="hamburger">☰</div>
+        <nav id="menu">
+            <a class="men" href="index.html">INICIO</a>
+            <a class="men" href="quienes.html">¿QUIENES SOMOS?</a>
+            <a class="men" href="productos.html">PRODUCTOS</a>
+            <a class="men" href="servicios.html">SERVICIOS</a>
+            <a class="men" href="#">BLOG</a>
+            <a class="contactenos" href="#">CONTACTENOS</a>
+        </nav>
+    </header>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+
+        hamburger.addEventListener('click', () => {
+        menu.classList.toggle('open');
+    });
+    </script>
+    <section class="cuerpo">
+<div class="container">
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" alt="Inteligencia Artificial">
+      <div>
+        <h2>Desarrollo IA</h2>
+        <p>Soluciones basadas en inteligencia artificial que impulsan la automatización, el análisis avanzado de datos y la toma de decisiones.</p>
+        <a href="#" class="cta">Ir a Desarrollo IA</a>
+      </div>
+    </div>
+
+    <div class="service reverse">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Software empresarial">
+      <div>
+        <h2>Desarrollo de Software Empresarial a la Medida</h2>
+        <p>Diseñamos e implementamos sistemas empresariales como Web Apps, Cloud Apps y Mobile Apps, acompañando todo el ciclo de vida del software.</p>
+        <ul>
+          <li>Arquitectura, desarrollo, calidad y soporte.</li>
+          <li>Entregables cortos con feedback continuo.</li>
+          <li>Equipos con experiencia internacional.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984" alt="Consultoría tecnológica">
+      <div>
+        <h2>Consultoría en Arquitectura y Desarrollo</h2>
+        <p>Acompañamos decisiones tecnológicas estratégicas para garantizar innovación, escalabilidad y eficiencia.</p>
+        <ul>
+          <li>Definición de arquitecturas y tecnologías.</li>
+          <li>Migración a la nube y DevOps.</li>
+          <li>Modernización de sistemas existentes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service reverse">
+      <img src="https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2" alt="Integración de aplicaciones">
+      <div>
+        <h2>Integración de Aplicaciones</h2>
+        <p>Diseñamos arquitecturas de integración robustas que conectan sistemas nuevos y existentes de forma segura y escalable.</p>
+        <ul>
+          <li>SOA, BPM y Microservicios.</li>
+          <li>APIs seguras y middleware (ESB).</li>
+          <li>Automatización de procesos de negocio.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Portales e intranet">
+      <div>
+        <h2>Portales de Contenido e Intranets</h2>
+        <p>Creamos portales e intranets modernos, seguros y colaborativos que centralizan información y procesos.</p>
+        <ul>
+          <li>Experiencia de usuario optimizada.</li>
+          <li>Portales transaccionales seguros.</li>
+          <li>Gestión de contenidos ágil.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service reverse">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Soluciones completas">
+      <div>
+        <h2>Desarrollo de Soluciones Completas</h2>
+        <p>Nos encargamos de todo: análisis, desarrollo, despliegue, soporte y evolución de su sistema de información.</p>
+        <ul>
+          <li>Infraestructura en la nube incluida.</li>
+          <li>Soporte y monitoreo permanente.</li>
+          <li>Arquitecturas modernas y escalables.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1581091215367-59ab6c6b1d7d" alt="Capacitación TI">
+      <div>
+        <h2>Capacitación y Entrenamiento en TI</h2>
+        <p>Programas de formación práctica en tecnologías modernas, adaptados al contexto empresarial.</p>
+        <ul>
+          <li>Lenguajes, frameworks y cloud.</li>
+          <li>IA, ciberseguridad y DevSecOps.</li>
+          <li>Metodologías ágiles.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer__addr">
+    <img src="img/white-logo@72x.png" alt="">
+    <p>&copy; 2025, todos los derechos reservados, Modusoftware SAS.</p>
+  </div>
+  
+  <ul class="footer__nav">
+    <li class="nav__item">
+      <h2 class="nav__title">Categorias</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">Inicio</a>
+            </li>
+            <li>
+            <a href="#">¿Quienes somos?</a>
+            </li>  
+            <li>
+            <a href="#">Productos</a>
+            </li>
+            <li>
+            <a href="#">Servicios</a>
+            </li>
+            <li>
+            <a href="#">Blog</a>
+            </li>
+        </ul>
+        </li>
+        
+        <li class="nav__item">
+      <h2 class="nav__title">Productos</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">ModuAI</a>
+            </li>
+            <li>
+            <a href="#">Hela</a>
+            </li>
+            <li>
+            <a href="ciberseguridad.html">Ciberseguridad</a>
+            </li>    
+            <li>
+            <a href="#">Modusoftware</a>
+            </li>
+        </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="footer__addr">
+        
+    <h2>Contactanos</h2>
+    
+    <address>
+    <a href="https://wa.me/+573005876899" target="_blank">(+57) 300 5876899</a> / 
+    <a href="https://wa.me/+573153310814" target="_blank">(+57) 315 3310814</a>
+    <br>
+    <a href="https://wa.me/+573003985665" target="_blank">(+57) 300 3985665</a> / 
+    <a href="https://wa.me/+573013869310" target="_blank">(+57) 301 3869310</a> 
+      <a class="footer__btn" href="mailto:contactenos@modusoftware.com">contactenos@modusoftware.com</a>
+    </address>
+  </div>
+
+</footer>
+</body>
+</html>

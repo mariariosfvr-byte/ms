@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/banner.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="img/white-logo@72x.png" alt=""></div>
+        <div class="hamburger" id="hamburger">☰</div>
+        <nav id="menu">
+            <a class="men" href="index.html">INICIO</a>
+            <a class="men" href="quienes.html">¿QUIENES SOMOS?</a>
+            <a class="men" href="productos.html">PRODUCTOS</a>
+            <a class="men" href="servicios.html">SERVICIOS</a>
+            <a class="men" href="#">BLOG</a>
+            <a class="contactenos" href="#">CONTACTENOS</a>
+        </nav>
+    </header>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+
+        hamburger.addEventListener('click', () => {
+        menu.classList.toggle('open');
+    });
+    </script>
+    <section class="cuerpo">
+  <div class="container">
+    <div class="productsProduct">
+
+      <div class="product-cardProduct">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef" alt="Hela Health">
+        <div>
+          <h2>Hela Health</h2>
+          <p>
+            Plataforma digital enfocada en el sector salud, diseñada para optimizar procesos clínicos, administrativos y de atención al paciente.
+          </p>
+          <ul>
+            <li>Gestión de información médica.</li>
+            <li>Soporte para procesos clínicos y operativos.</li>
+            <li>Arquitectura segura y escalable.</li>
+          </ul>
+          <a href="#" class="btnProductsProduct">Ver producto</a>
+        </div>
+      </div>
+
+      <div class="product-cardProduct reverseProduct">
+        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c" alt="Hela Audit">
+        <div>
+          <h2>Hela Audit</h2>
+          <p>
+            Solución orientada al control, auditoría y cumplimiento, que permite analizar procesos, detectar riesgos y asegurar la trazabilidad de la información.
+          </p>
+          <ul>
+            <li>Seguimiento y control de procesos.</li>
+            <li>Reportes y análisis para toma de decisiones.</li>
+            <li>Cumplimiento normativo.</li>
+          </ul>
+          <a href="#" class="btnProducts">Ver producto</a>
+        </div>
+      </div>
+
+      <div class="product-cardProduct">
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="Hela Pet">
+        <div>
+          <h2>Hela Pet</h2>
+          <p>
+            Plataforma diseñada para el cuidado y gestión de mascotas, conectando propietarios, veterinarias y servicios especializados.
+          </p>
+          <ul>
+            <li>Historial y control de salud de mascotas.</li>
+            <li>Gestión de servicios veterinarios.</li>
+            <li>Experiencia amigable y accesible.</li>
+          </ul>
+          <a href="#" class="btnProductsProduct">Ver producto</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer__addr">
+    <img src="img/white-logo@72x.png" alt="">
+    <p>&copy; 2025, todos los derechos reservados, Modusoftware SAS.</p>
+  </div>
+  
+  <ul class="footer__nav">
+    <li class="nav__item">
+      <h2 class="nav__title">Categorias</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">Inicio</a>
+            </li>
+            <li>
+            <a href="#">¿Quienes somos?</a>
+            </li>  
+            <li>
+            <a href="#">Productos</a>
+            </li>
+            <li>
+            <a href="#">Servicios</a>
+            </li>
+            <li>
+            <a href="#">Blog</a>
+            </li>
+        </ul>
+        </li>
+        
+        <li class="nav__item">
+      <h2 class="nav__title">Productos</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">ModuAI</a>
+            </li>
+            <li>
+            <a href="#">Hela</a>
+            </li>
+            <li>
+            <a href="ciberseguridad.html">Ciberseguridad</a>
+            </li>    
+            <li>
+            <a href="#">Modusoftware</a>
+            </li>
+        </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="footer__addr">
+        
+    <h2>Contactanos</h2>
+    
+    <address>
+    <a href="https://wa.me/+573005876899" target="_blank">(+57) 300 5876899</a> / 
+    <a href="https://wa.me/+573153310814" target="_blank">(+57) 315 3310814</a>
+    <br>
+    <a href="https://wa.me/+573003985665" target="_blank">(+57) 300 3985665</a> / 
+    <a href="https://wa.me/+573013869310" target="_blank">(+57) 301 3869310</a> 
+      <a class="footer__btn" href="mailto:contactenos@modusoftware.com">contactenos@modusoftware.com</a>
+    </address>
+  </div>
+
+</footer>
+</body>
+</html>

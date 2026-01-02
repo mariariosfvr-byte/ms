@@ -1,0 +1,23 @@
+global-styling:
+  css:
+    theme:
+      css/header.css: {}
+      css/index.css: {}
+      css/footer.css: {}
+      https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css:
+        {}
+global-scripts:
+  js:
+    https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js:
+      {}
+    js/content2.js: {}
+    https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/js/all.min.js: {}
+
+libs:
+  css:
+    theme:
+      libs/slider-pro/css/slider-pro.min.css: {}
+      libs/fancybox/css/jquery.fancybox.css: {}
+  js:
+    libs/slider-pro/js/jquery.sliderPro.min.js: {}
+    libs/fancybox/js/jquery.fancybox.min.js: {}

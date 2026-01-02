@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/banner.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="img/white-logo@72x.png" alt=""></div>
+        <div class="hamburger" id="hamburger">☰</div>
+        <nav id="menu">
+            <a class="men" href="index.html">INICIO</a>
+            <a class="men" href="quienes.html">¿QUIENES SOMOS?</a>
+            <a class="men" href="productos.html">PRODUCTOS</a>
+            <a class="men" href="servicios.html">SERVICIOS</a>
+            <a class="men" href="#">BLOG</a>
+            <a class="contactenos" href="contactenos.html">CONTACTENOS</a>
+        </nav>
+    </header>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+
+        hamburger.addEventListener('click', () => {
+        menu.classList.toggle('open');
+    });
+    </script>
+
+<!--Banner-->
+    <section class="top">
+        <div class="top-img">
+            <img src="img/IlusHello.png" alt="">
+        </div>
+        <div class="top-text">
+            <h2>Creamos soluciones tecnológicas a la medida que transforman tu negocio.</h2>
+            <button class="btn">Conócenos</button>
+        </div>
+    </section>
+<section class="cuerpo">
+<!--Servicios-->
+    <h3>Servicios</h3>
+    <div class="cards-gridIndex">
+        <div class="cardIndex">
+            <p>Desarrollo IA</p>
+        </div>
+
+        <div class="cardIndex">
+            <p>Desarrollo de software empresarial a la medida</p>
+        </div>
+
+        <div class="cardIndex">
+            <p>Consultoría en arquitectura y desarrollo de software</p>
+        </div>
+
+        <div class="cardIndex">
+            <p>Integración de aplicaciones</p>
+        </div>
+
+        <div class="cardIndex">
+            <p>Diseño e implementación de portales de contenidos transaccionales e intranets</p>
+        </div>
+
+        <div class="cardIndex">
+            <p>Desarrollo de soluciones completas</p>
+        </div>
+        <div class="cardIndex">
+            <p>Capacitación y entrenamiento en TI</p>
+        </div>
+        <div class="cardIndex">
+            <p>Ciberseguridad</p>
+        </div>
+    </div>
+
+<!--Clientes-->
+    <section class="comp3Index">
+        <h3>Clientes</h3>
+        <div>
+            <img src="img/Aldeamo-Logo.png" alt="">
+            <img src="img/Keralty-Logo.png" alt="">
+            <img src="img/logo-sitic.png" alt="" style="width: 10%;">
+            <img src="img/Trustonic-Logo.png" alt="">
+        </div>
+    </section>
+
+<!--Metdologias-->
+    <section class="comp8Index">
+        <h3>Metodología de desarrollo</h3>
+        <section class="servicesIndex">
+            <div class="serviceIndex">Agilidad</div>
+            <div class="serviceIndex">Arquitectura de software</div>
+            <div class="serviceIndex">Patrones de diseño y arquitectura</div>
+            <div class="serviceIndex">Buenas prácticas</div>
+            <div class="serviceIndex">Estándares de programación</div>
+            <div class="serviceIndex">Pruebas de carga y estrés</div>
+            <div class="serviceIndex">DevOps</div>
+            <div class="serviceIndex">SOA y Microservicios</div>
+            <div class="serviceIndex">Entrega continua</div>
+            <div class="serviceIndex">Automatización de todo el ciclo de desarrollo de software</div>
+            <div class="serviceIndex">Bases de datos SQL y No SQL</div>
+            <div class="serviceIndex">Profiling</div>
+        </section>
+    </section>
+
+<!--Tecnologia-->
+    <section class="comp2Index">
+        <h3>Tecnologías</h3>
+        <div class="wrapperIndex">
+        <div class="sliderIndex">
+            <div class="slideIndex">
+                <img src="img/Java.png" alt="">
+                <img src="img/mogo-logo.png" alt="">
+                <img src="img/Mysql-logo.png" alt="">
+                <img src="img/Node-logo.png" alt="">
+                <img src="img/oracle_logo_icon.png" alt="">
+                <img src="img/phyton.png" alt="">
+                <img src="img/React-logo.png" alt="">
+                <img src="img/Java.png" alt="">
+                <img src="img/mogo-logo.png" alt="">
+                <img src="img/Mysql-logo.png" alt="">
+                <img src="img/Node-logo.png" alt="">
+                <img src="img/oracle_logo_icon.png" alt="">
+                <img src="img/phyton.png" alt="">
+                <img src="img/React-logo.png" alt="">
+            </div>
+            <div class="slideIndex">
+                <img src="img/Java.png" alt="">
+                <img src="img/mogo-logo.png" alt="">
+                <img src="img/Mysql-logo.png" alt="">
+                <img src="img/Node-logo.png" alt="">
+                <img src="img/oracle_logo_icon.png" alt="">
+                <img src="img/phyton.png" alt="">
+                <img src="img/React-logo.png" alt="">
+                <img src="img/Java.png" alt="">
+                <img src="img/mogo-logo.png" alt="">
+                <img src="img/Mysql-logo.png" alt="">
+                <img src="img/Node-logo.png" alt="">
+                <img src="img/oracle_logo_icon.png" alt="">
+                <img src="img/phyton.png" alt="">
+                <img src="img/React-logo.png" alt="">
+            </div>
+        </div>
+        </div>  
+    </section>
+
+<!--Modelos-->
+    <section class="comp4Index">
+        <h3>Modelos de Engagement</h3>
+		<div class="container1Index">
+			<div class="card1Index">
+				<div class="content1Index">
+					<div class="imgBxIndex">
+						<img src="img/Proyecto-fijo.png">
+					</div>
+					<div class="contentBxIndex">
+						<h3>Proyecto fijo</h3>
+					</div>
+				</div>
+			</div>
+			<div class="card1Index">
+				<div class="content1Index">
+					<div class="imgBxIndex">
+						<img src="img/Equipo-dedicado.png">
+					</div>
+					<div class="contentBxIndex">
+						<h3>Equipo dedicado</h3>
+					</div>
+				</div>
+			</div>
+			<div class="card1Index">
+				<div class="content1Index">
+					<div class="imgBxIndex">
+						<img src="img/staff.png">
+					</div>
+					<div class="contentBxIndex">
+						<h3>Staff augmentation</h3>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+<!--Ventajas-->
+    <section class="comp4Index">
+        <h3>Ventajas</h3>
+        <div class="services1Index">
+            <div class="service1Index">
+                <div class="numIndex">1</div>
+                <div class="title1Index">Modusoftware es una empresa especializada en desarrollo de soluciones empresariales desde 2008.</div>
+            </div>
+            <div class="service1Index">
+                <div class="numIndex">2</div>
+                <div class="title1Index">Implementación y despliegue de soluciones para pymes y empresas medianas y grandes.</div>
+            </div>
+            <div class="service1Index">
+                <div class="numIndex">3</div>
+                <div class="title1Index">Nuestros colaboradores cuentan con 10 a 20 años de experiencia en desarrollo de software y gestión de proyectos.</div>
+            </div>
+        </div>
+        <div class="linkVentajasIndex">
+            <a href="">Conoce más</a>
+        </div>
+    </section>
+</section>
+
+
+<footer class="footer">
+  <div class="footer__addr">
+    <img src="img/white-logo@72x.png" alt="">
+    <p>&copy; 2025, todos los derechos reservados, Modusoftware SAS.</p>
+  </div>
+  
+  <ul class="footer__nav">
+    <li class="nav__item">
+      <h2 class="nav__title">Categorias</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">Inicio</a>
+            </li>
+            <li>
+            <a href="#">¿Quienes somos?</a>
+            </li>  
+            <li>
+            <a href="#">Productos</a>
+            </li>
+            <li>
+            <a href="#">Servicios</a>
+            </li>
+            <li>
+            <a href="#">Blog</a>
+            </li>
+        </ul>
+        </li>
+        
+        <li class="nav__item">
+      <h2 class="nav__title">Productos</h2>
+
+        <ul class="nav__ul">
+            <li>
+            <a href="#">ModuAI</a>
+            </li>
+            <li>
+            <a href="#">Hela</a>
+            </li>
+            <li>
+            <a href="ciberseguridad.html">Ciberseguridad</a>
+            </li>    
+            <li>
+            <a href="#">Modusoftware</a>
+            </li>
+        </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="footer__addr">
+        
+    <h2>Contactanos</h2>
+    
+    <address>
+    <a href="https://wa.me/+573005876899" target="_blank">(+57) 300 5876899</a> / 
+    <a href="https://wa.me/+573153310814" target="_blank">(+57) 315 3310814</a>
+    <br>
+    <a href="https://wa.me/+573003985665" target="_blank">(+57) 300 3985665</a> / 
+    <a href="https://wa.me/+573013869310" target="_blank">(+57) 301 3869310</a> 
+      <a class="footer__btn" href="mailto:contactenos@modusoftware.com">contactenos@modusoftware.com</a>
+    </address>
+  </div>
+
+</footer>
+</body>
+
+</html>
+
+
+
+
